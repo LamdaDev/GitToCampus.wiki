@@ -38,4 +38,6 @@ Some points most members thought we should start doing
 * Start having standups with meetings to gauge the progress of others 
 
 Moving forward, most of the team emphasized that there needs to be a reduction in ambiguity regarding the repository and project documents. Many members found themselves searching for documents or answers to questions that should be relatively simple to find. Overall, better organizing such documents and information would lead to less confusion amongst teammates, and allow us to focus on what needs to be delivered. 
+
+
 * 
