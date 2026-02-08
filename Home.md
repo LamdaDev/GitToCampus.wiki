@@ -2,11 +2,10 @@
 
 Welcome to the official project wiki for **GitToCampus**, a Concordia University campus guide mobile app built by **Team GitGood** for **SOEN 390**.
 
-## Setting up the Repository
+## Prerequisites - Setting up the Repository
 
 This is an Expo-based React Native app using TypeScript and the managed workflow.
 
-## Prerequisites
 - **Node.js** (version 14 or later): Download from [nodejs.org](https://nodejs.org/).
 - **npm** or **yarn**: Comes with Node.js.
 - **Expo CLI**: Install globally with `npm install -g @expo/cli`.
