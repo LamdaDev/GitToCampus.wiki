@@ -2,8 +2,6 @@
 
 Welcome to the official project wiki for **GitToCampus**, a Concordia University campus guide mobile app built by **Team GitGood** for **SOEN 390**.
 
-# Preliminaries
-
 ## Setting up the Repository
 
 This is an Expo-based React Native app using TypeScript and the managed workflow.
