@@ -1,1 +1,3 @@
-**Copyright and Licensing Notice:** © GitGood Team, GitToCampus Project, 2026. All rights reserved. This repository and its contents are provided for academic and evaluation purposes unless otherwise specified. Any third-party software, services, datasets, trademarks, or visual assets referenced or integrated into the project remain the property of their respective owners and are governed by their own licensing terms.
+**Copyright and Licensing Notice:** © GitGood Team, GitToCampus Project, 2026. All rights reserved. 
+
+This repository and its contents are provided for academic and evaluation purposes unless otherwise specified. Any third-party software, services, datasets, trademarks, or visual assets referenced or integrated into the project remain the property of their respective owners and are governed by their own licensing terms.
