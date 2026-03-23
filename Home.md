@@ -83,5 +83,40 @@ This is an Expo-based React Native app using TypeScript and the managed workflow
 - On your device (Android or iOS), open Expo Go and scan the QR code.
 - Ensure your computer and device are on the same Wi-Fi network.
 
-## Assumptions
-- This project uses Expo managed workflow.
+### Microsoft Clarity Setup (Android)
+
+Add this line to your local `.env`:
+
+```env
+EXPO_PUBLIC_CLARITY_PROJECT_ID=vplfxyqben
+```
+
+#### Install Dependencies
+
+From the `mobile` folder, install packages:
+
+```bash
+npm install
+```
+
+#### Build and Run Dev Client (Required)
+
+Build and install the Android dev client:
+
+```bash
+npx expo run:android
+```
+
+Start Metro in dev-client mode:
+
+```bash
+npx expo start --dev-client -c
+```
+
+#### Verify Clarity Session
+
+1. Open the installed app on an emulator or Android device.
+2. Do **not** open it in Expo Go.
+3. Use the app for 1 to 2 minutes by navigating screens and tapping around.
+4. Check the Microsoft Clarity dashboard for a new session after a short delay.
+
